@@ -1,9 +1,9 @@
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=0E75B6&center=true&vCenter=true&width=600&lines=Hi+there!+%F0%9F%91%8B;I'm+Bruno+Oliveira;Full+Stack+Engineer;Software+Architect" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=30&pause=1000&color=0E75B6&center=true&vCenter=true&width=650&lines=Ol%C3%A1!+%F0%9F%91%8B+Eu+sou+o+Bruno+Oliveira;Dev+Full+Stack+J%C3%BAnior;Da+log%C3%ADstica+para+a+tecnologia" alt="Typing SVG" />
 </div>
 
 <p align="center">
-  <em>Passionate developer focused on building scalable systems, clean APIs, and robust frontends.</em>
+  <em>Mais de 5 anos de operação em armazéns, hoje construindo os sistemas que essa operação usa.</em>
 </p>
 
 <div align="center">
@@ -13,67 +13,43 @@
 
 ---
 
-### 👨‍💻 About Me
+### 👨‍💻 Sobre mim
 
-<details>
-  <summary><b>✨ Click to know more about me</b></summary>
-  <br/>
-  
-  - 🔭 **Working on:** SaaS platforms (like WMS Obras) and scalable REST APIs.
-  - 🌱 **Learning:** Advanced Software Architecture, Clean Code, and Cloud Infrastructure.
-  - 👯 **Collaborating on:** Open Source projects and challenging backend architectures.
-  - 💬 **Ask me about:** Node.js, React, NestJS, and Relational Databases (Postgres, Oracle).
-  - ⚡ **Fun fact:** I love turning coffee into pragmatic code and solving hard technical challenges!
-</details>
+Comecei no chão do armazém, como auxiliar de depósito, passei por faturamento e cheguei a encarregado de expedição, liderando equipes e trabalhando diretamente com WMS. Hoje atuo com suporte técnico, treinamento de usuários e implantação de WMS, enquanto estudo Análise e Desenvolvimento de Sistemas e construo meus próprios produtos.
+
+Essa vivência me deu algo que não se aprende só em curso: entender como a operação realmente funciona antes de pensar na solução em tecnologia.
+
+- 🔭 **Trabalhando com:** plataformas SaaS e APIs REST (Node.js, TypeScript)
+- 🌱 **Estudando:** arquitetura de software, clean code e infraestrutura em nuvem
+- 💬 **Pergunte-me sobre:** Node.js, Vue.js, WMS e bancos relacionais (PostgreSQL, Oracle)
 
 ---
 
-### 🛠️ Tech Stack & Skills
+### 🛠️ Stack
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=ts,js,nodejs,react,nextjs,express,nestjs,postgres,redis,docker,githubactions" alt="Tech Stack Icons" />
+    <img src="https://skillicons.dev/icons?i=ts,js,nodejs,vue,react,nextjs,express,nestjs,postgres,redis,docker,githubactions" alt="Tech Stack Icons" />
   </a>
 </p>
 
 ---
 
-### 🏆 Spotlight Projects
+### 🏆 Projetos em destaque
 
-| Project | Description | Tech Stack |
-|---------|-------------|------------|
-| 🏗️ **[MTObras (SaaS)](https://github.com/Brunom-Oliveira/MTObras)** | Plataforma SaaS WMS para gestão de materiais na construção civil. | `TypeScript` `Node.js` |
-| 🐼 **[Caixa Panda (PDV)](https://github.com/Brunom-Oliveira/PJ_caixa_Panda)** | Ponto de Venda (PDV) com integração de hardware e design responsivo. | `TypeScript` `React` |
-| 💪 **[FlowFit](https://github.com/Brunom-Oliveira/FlowFit)** | Aplicação Web interativa voltada para fitness (Deploy na Vercel). | `TypeScript` `Next.js` |
-| 🚀 **[Zenvo SaaS](https://github.com/Brunom-Oliveira/Brunom-Oliveira/tree/main/Zenvo_saas)** | Plataforma Multi-tenant com auth, agendamentos e planos. | `React` `Node.js` |
+| Projeto | Descrição | Stack |
+|---------|-----------|-------|
+| 🏗️ **[MTObras](https://github.com/Brunom-Oliveira/MTObras)** | SaaS de gestão de materiais, estoques e compras para a construção civil — um WMS para o canteiro de obras, com reserva automática de estoque na aprovação de solicitações. | `TypeScript` `Node.js` `Prisma` `PostgreSQL` |
+| 🐼 **[Caixa Panda](https://github.com/Brunom-Oliveira/PJ_caixa_Panda)** | Ponto de venda (PDV) com design responsivo. | `TypeScript` `React` |
+| 💪 **[FlowFit](https://github.com/Brunom-Oliveira/FlowFit)** | Aplicação web voltada para fitness. | `TypeScript` `Next.js` |
+| 🎙️ **[Whisper Transcriber](https://github.com/Brunom-Oliveira/whisper-transcriber)** | Transcrição de áudio com Whisper. | `TypeScript` |
+| ✂️ **Zenvo SaaS** *(privado)* | Plataforma multi-tenant para barbearias e salões, com autenticação, agendamentos e planos. | `Vue` `Node.js` |
 
 ---
 
-### 📊 GitHub Analytics
+### 📊 GitHub em números
 
 <div align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=Brunom-Oliveira&show_icons=true&theme=radical" height="150" alt="GitHub Stats" />
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Brunom-Oliveira&layout=compact&theme=radical" height="150" alt="Top Languages" />
 </div>
-
-<details>
-  <summary><b>🐍 View Contribution Snake Animation</b></summary>
-  <br/>
-  <div align="center">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Brunom-Oliveira/Brunom-Oliveira/output/github-contribution-grid-snake-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Brunom-Oliveira/Brunom-Oliveira/output/github-contribution-grid-snake.svg">
-      <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/Brunom-Oliveira/Brunom-Oliveira/output/github-contribution-grid-snake.svg">
-    </picture>
-  </div>
-</details>
-
----
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Brunom-Oliveira&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
-</p>
-
-<p align="center">
-  <i>Let's build something amazing together! 🚀</i>
-</p>
